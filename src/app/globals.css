@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #3b2f2a;
+  --muted: #8a7468;
+  --bg-from: #fff8ee;
+  --bg-to: #ffd9bf;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #f5ebe3;
+    --muted: #b5a296;
+    --bg-from: #2a2220;
+    --bg-to: #3d2a22;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: linear-gradient(160deg, var(--bg-from), var(--bg-to)) fixed;
+  font-family: var(--font-pretendard), "Pretendard Variable", Pretendard,
+    -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
